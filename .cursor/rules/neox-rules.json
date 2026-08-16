@@ -1,0 +1,12 @@
+{
+  "rootNamespace": "Neox.Events",
+  "solutionSlug": "events-sdk",
+  "productName": "Events SDK",
+  "paths": {},
+  "specs": {
+    "root": "specs",
+    "features": "specs/features",
+    "featuresIndex": "specs/README.md",
+    "glossaryOwner": "domain-glossary"
+  }
+}
