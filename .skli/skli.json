@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/zortracks/skli/main/schemas/skli.project.schema.json",
+  "version": 1,
+  "name": "events-sdk",
+  "description": "",
+  "versioning": "tag",
+  "tags": [],
+  "skills": {},
+  "rules": {
+    "specs-documentation": {
+      "source": "local",
+      "path": ".cursor/rules/specs-documentation.mdc",
+      "versioning": "none",
+      "ide": "cursor"
+    },
+    "plan-mode-phase-commits": {
+      "source": "local",
+      "path": ".cursor/rules/plan-mode-phase-commits.mdc",
+      "versioning": "none",
+      "ide": "cursor"
+    }
+  },
+  "agents": {}
+}
